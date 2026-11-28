@@ -44,6 +44,12 @@ describe("App", () => {
     }
   });
 
+  it("shows a sample RecipeCard in the theme colours", () => {
+    render(<App />);
+    const region = screen.getByRole("region", { name: "Recipe card" });
+    expect(region.className).toBe("card recipe-card panel");
+  });
+
   it("renders the surface swatches and the full categorical ramp", () => {
     const { container } = render(<App />);
     expect(screen.getByText("--accent")).toBeTruthy();
