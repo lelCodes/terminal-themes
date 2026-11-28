@@ -1,7 +1,7 @@
 {
   "name": "@lelcodes/ui",
-  "version": "0.3.0",
-  "description": "Shared UI for the lelcodes.github.io sites: terminal theme palettes, theme switcher, back link, footer credits, select, collapsible, card, filter bar, switch, save status, reset button, number stepper, tabs, about panel, recipe card, blog post, and the shared lint configs.",
+  "version": "0.2.0",
+  "description": "Shared UI for the lelcodes.github.io sites: terminal theme palettes, theme switcher, back link, footer credits, select, collapsible, card, filter bar, switch, save status, reset button, number stepper, tabs, about panel, and the shared lint configs.",
   "license": "GPL-3.0-or-later",
   "type": "module",
   "repository": {

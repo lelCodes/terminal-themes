@@ -1,16 +1,7 @@
 // Terminal Themes. Copyright (C) 2026 lelCodes. Licensed under GPL-3.0-or-later; see LICENSE.
 
 import "./App.css";
-import {
-  BackLink,
-  Card,
-  FooterCredits,
-  RecipeCard,
-  ThemeSwitcher,
-  useAnsiMode,
-  useTheme,
-  type Recipe,
-} from "@lelcodes/ui";
+import { BackLink, Card, FooterCredits, ThemeSwitcher, useAnsiMode, useTheme } from "@lelcodes/ui";
 import { Terminal } from "./terminal";
 
 const SURFACE_TOKENS = [
@@ -31,21 +22,6 @@ const RAMP_TOKENS = [
   })),
   { token: "--item-forced", label: "forced" },
 ];
-
-const SAMPLE_RECIPE: Recipe = {
-  title: "Recipe card",
-  totalTime: "30 min",
-  times: [
-    { label: "Prep", value: "5 min" },
-    { label: "Cook", value: "20 min" },
-  ],
-  ingredients: ["1 bag cranberries", "1 cup orange juice", "1 cup sugar"],
-  steps: [
-    { action: "Combine everything in a pot over low heat" },
-    { checkpoint: "When simmering", action: "Cover with a lid" },
-    { checkpoint: "After berries burst", action: "Taste and adjust" },
-  ],
-};
 
 function App() {
   const [theme, setTheme] = useTheme();
@@ -90,8 +66,6 @@ function App() {
           ))}
         </div>
       </Card>
-
-      <RecipeCard recipe={SAMPLE_RECIPE} className="panel" />
 
       <FooterCredits
         licenseHref="https://github.com/lelCodes/terminal-themes/blob/main/LICENSE"
