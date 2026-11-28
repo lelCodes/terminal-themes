@@ -4,9 +4,9 @@
 
 | Measure | Lines added |
 |---|---|
-| **By Claude** | 5,013 |
+| **By Claude** | 5,827 |
 | **By the author** | 0 |
-| **Total since baseline** | 5,013 |
+| **Total since baseline** | 5,827 |
 
 Baseline commit `6d61098` (2026-10-30). Regenerate with `node scripts/ai-attribution.mjs`.
 
@@ -30,4 +30,4 @@ Baseline commit `6d61098` (2026-10-30). Regenerate with `node scripts/ai-attribu
 - `AI-USAGE.md`
 - `.ai-attribution/**`
 
-_Generated 2026-11-21 22:58:20Z.
+_Generated 2026-11-28 17:22:25Z.
