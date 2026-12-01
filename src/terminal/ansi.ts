@@ -4,7 +4,7 @@
 // stays declarative and the mapping is assertable in tests.
 //
 // The role map is transcribed from the dark-ansi reverse map in
-// reference-material/ansi — the slot each Claude Code UI token actually reads.
+// reference-material/design/ansi — the slot each Claude Code UI token actually reads.
 // Light profiles use the same roles against the normal (0–7) slots; that switch
 // happens in CSS via the --ansi-ui-* indirection, not here.
 
